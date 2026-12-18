@@ -1,4 +1,4 @@
-# LRU Cache (Java)
+# LRU Cache (C++)
 
 ## Overview
 A fixed-capacity Least Recently Used cache. When capacity is exceeded, the least recently accessed entry is evicted.
