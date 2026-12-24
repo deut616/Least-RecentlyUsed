@@ -1,4 +1,4 @@
-# LRU Cache (Python)
+# LRU.py (Python)
 
 ## Overview
 A fixed-capacity Least Recently Used (LRU) cache implemented in Python. When capacity is exceeded, the least recently accessed entry is evicted.
